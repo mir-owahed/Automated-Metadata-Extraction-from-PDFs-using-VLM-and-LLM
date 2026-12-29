@@ -14,6 +14,22 @@ This project presents an automated, confidence-aware pipeline that converts PDFs
 
 The system is designed around a schema-driven architecture: each field is managed through a per-field extractor registry and is associated with a confidence score and an extraction-method tag. Low-confidence records can therefore be routed to a human-review queue.
 
+## Key Features
+
+- **VLM-based PDF parsing:** Converts PDF content into AI-ready Markdown.
+- **LaTeX preservation and raw LaTeX output:** Preserves scientific formulas, mathematical equations, and symbols in raw LaTeX format.
+- **Three-tier metadata extraction:** Combines deterministic rules, PDF structural analysis, and an LLM fallback.
+- **23 structured metadata fields:** Extracts metadata using a defined schema.
+- **Caching and resumability:** Saves completed results and resumes processing from where it stopped. Reuses cached LLM responses to avoid unnecessary API calls and reduce processing costs.
+- **Anti-hallucination and source-grounded metadata extraction:** Extracts metadata from the document and accepts only values that can be matched to the source text, helping reduce incorrect or fabricated metadata.
+- **Long-document support:** Can process documents with dozens or even hundreds of pages.
+- **Reading-order and multi-column support:** Maintains the correct reading order and handles multi-column layouts.
+- **Scanned/image PDF support:** Can read and extract content from scanned and image-based PDFs.
+- **Scalability and batch processing:** Supports bulk processing of large numbers of PDF documents in a single run.
+- **Confidence-aware extraction:** Assigns a confidence score and extraction-method tag to every extracted field.
+- **Human-in-the-loop review:** Supports a review queue for low-confidence records.
+- **Structured, auditable output:** Uses a schema-driven design to make extraction traceable and reviewable.
+
 
 ## Technology and Methods
 
