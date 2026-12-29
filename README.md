@@ -20,7 +20,7 @@ The system is designed around a schema-driven architecture: each field is manage
 The paper identifies the following technologies and methods:
 
 - **Python** — application implementation.
-- **Vision-Language Model (VLM)** — PDF parsing and conversion to AI-ready Markdown.
+- **Vision-Language Model (VLM)** — PDF parsing and conversion to AI-ready.
 - **Gemini 2.5 Flash Lite** — LLM fallback for missing metadata fields.
 - **LangExtract** — LLM-based extraction workflow.
 - **Deterministic rules and patterns** — rule-based metadata extraction.
