@@ -141,12 +141,7 @@ This repository accompanies the published research paper. Implementation instruc
 If you use or refer to this work, please cite the paper as follows:
 
 ```text
-Ali, M. O., & Sutradhar, B. (2026).
-Design and Implementation of an Automated Metadata Extraction System
-for Heterogeneous PDFs Using Vision-Language and Large Language Models.
-Proceedings of the National Conference on Intelligent and Smart Digital
-Library (ISDL-2026).
-ISBN: 978-81-990642-1-8.
+Ali, M. O., & Sutradhar, B. (2026). Design and implementation of an automated metadata extraction system for heterogeneous PDFs using vision-language and large language models. In P. K. Bhowmick, S. K. Jalal, S. Guha Roy, M. Manivannan, & H. K. Biswal (Eds.), *Proceedings of the National Conference on Intelligent and Smart Digital Library (ISDL-2026).* Edition.
 ```
 
 ---
