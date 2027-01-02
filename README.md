@@ -16,7 +16,7 @@ The system is designed around a schema-driven architecture: each field is manage
 
 ## Key Features
 
-- **VLM-based PDF parsing:** Converts PDF content into AI-ready Markdown.
+- **VLM-based PDF convert:** Converts PDF content into AI-ready.
 - **LaTeX preservation and raw LaTeX output:** Preserves scientific formulas, mathematical equations, and symbols in raw LaTeX format.
 - **Three-tier metadata extraction:** Combines deterministic rules, PDF structural analysis, and an LLM fallback.
 - **23 structured metadata fields:** Extracts metadata using a defined schema.
